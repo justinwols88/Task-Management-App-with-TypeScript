@@ -1,0 +1,53 @@
+/* Add to existing index.css */
+
+/* Theme Variables */
+[data-theme="dark"] {
+  --bg-color: #212529;
+  --text-color: #ffffff;
+  --nav-bg: #343a40;
+  --nav-active: #495057;
+  --container-bg: #2d3436;
+  --border-color: #495057;
+}
+
+[data-theme="light"] {
+  --bg-color: #f5f5f5;
+  --text-color: #212529;
+  --nav-bg: white;
+  --nav-active: #007bff;
+  --container-bg: white;
+  --border-color: #ddd;
+}
+
+/* Apply Theme Variables */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav {
+  background: var(--nav-bg);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav a.active {
+  background: var(--nav-active);
+  color: white;
+}
+
+.exercise-container {
+  background: var(--container-bg);
+  border: 1px solid var(--border-color);
+}
+
+/* Ensure proper contrast in both themes */
+h1, h2, h3, h4 {
+  color: var(--text-color);
+}
+
+pre {
+  background: var(--nav-bg) !important;
+  color: var(--text-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
